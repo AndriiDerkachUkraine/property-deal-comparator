@@ -1,0 +1,43 @@
+{
+  "name": "property-deal-comparator",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "data": "tsx scripts/clean-data.ts",
+    "prebuild": "npm run data",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run data",
+    "test": "vitest run",
+    "verify": "npm run typecheck && npm run lint && npm test && npm run build",
+    "fetch-index": "tsx scripts/fetch-cbs-index.ts",
+    "benchmark": "tsx --env-file=.env.local scripts/benchmark.ts",
+    "redis-smoke": "tsx --env-file=.env.local scripts/redis-smoke.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "@upstash/ratelimit": "^2.2.4",
+    "@upstash/redis": "^1.41.1",
+    "@vercel/functions": "^3.12.0",
+    "next": "16.5.0",
+    "openai": "^7.68.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "vitest": "^4.1.12"
+  }
+}

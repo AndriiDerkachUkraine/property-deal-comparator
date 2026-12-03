@@ -1,6 +1,6 @@
 # Property Deal Comparator — השוואת מודעה לעסקאות שנסגרו
 
-**Live:** https://property-deal-comparator.vercel.app · **Repo:** this repository
+**Live:** https://property-deal-comparator.vercel.app · **Repo:** https://github.com/AndriiDerkachUkraine/property-deal-comparator
 
 A buyer pastes a Hebrew real-estate listing. An LLM extracts its attributes, **each with a verbatim quote from the text**. Code checks every value against its quote, and the user confirms or corrects the form. Deterministic code then compares the asking price per m² with comparable **historical deals from the provided sample**, shows exactly which deals were used and why, and states only what the data supports.
 
@@ -293,7 +293,7 @@ Questions sent to Madlan: none.
 
 | # | Criterion | Status |
 |---|---|---|
-| 1 | Public HTTPS URL; public GitHub repo with `asafr@madlan.co.il` invited | URL ✓ · repo and invite: pending |
+| 1 | Public HTTPS URL; public GitHub repo with `asafr@madlan.co.il` invited | URL ✓ · public repo ✓ · collaborator invite ✓ |
 | 2 | `lang="he" dir="rtl"`, Hebrew copy, numbers / ₪ / negative % render correctly on desktop and mobile | ✓ bidi isolates + tests; checked at 1280 px and 390 px |
 | 3 | Each example gives a form where every extracted field shows a verbatim quote; invalid → unknown; extra attributes as removable quotes | ✓ all 3 through the real model |
 | 4 | With the LLM simulated down / slow, the user fills the form manually and gets an analysis; text preserved | ✓ |
